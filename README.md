@@ -1,4 +1,4 @@
-# Data Cleaning Project
+ Data Cleaning Project
 
 ## Objective
 Learn how to clean and prepare raw data for machine learning.
@@ -19,3 +19,4 @@ Learn how to clean and prepare raw data for machine learning.
 
 ## Outcome
 Dataset is now clean, numerical, scaled, and ready for ML.
+
